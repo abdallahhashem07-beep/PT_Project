@@ -26,7 +26,7 @@ class Grid
 							// currPlayerNumber is: from 0 to MaxPlayerCount - 1
 
 	Card * clipboard;	   // This is used in general in copy/cut/paste card (should be set in copy/cut and got in paste)
-
+	Card* selectedCard; //This will be used in design mode to and it equals NULL if no card is selected
 	bool endGame;	       // A boolean indicating if the Game is ended or not (a player reaches the end cell of the grid or not)
 
 public:
@@ -53,7 +53,7 @@ public:
 
 	void SetClipboard(Card * card);  // A setter to be used in copy/cut (in order NOT to break class responsibilities)
 	Card * GetClipboard() const;	 // A getter to be used in paste (in order NOT to break class responsibilities)
-
+	void SetSelectedCard(Card* card);
 	void SetEndGame(bool endGame);	 // A setter for endGame data member
 	bool GetEndGame() const;		 // A getter for endGame data member
 
@@ -78,7 +78,7 @@ public:
 
 	void PrintErrorMessage(string msg); // Prints an error message on statusbar, Waits for mouse click then clears statusbar
 									    // We added this function once here because it is used many times by other classes
-
+	Card* GetCardAtCell(const CellPosition& pos) const;
 	~Grid(); // A destructor for any needed deallcations
 };
 

@@ -31,7 +31,7 @@ public:
 	                            // If the cell already contains a card, it does NOT add the object and returns false 
 
 	Card * GetCard() const;     // A getter for pCard of the cell
-	
+	void SetHighlighted(bool highlighted); // A setter for the highlighted data member added to be used when selecting a card
 	// ======= Drawing Functions ======= 
 
 	void Draw(Output* pOutput) const;	// Draws the Cell either has Card or No Card 

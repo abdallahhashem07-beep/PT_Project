@@ -5,7 +5,7 @@ class SelectCardAction :
     public Action
 {
 protected:
-	CellPosition CardPostion;
+	CellPosition CardPosition;
 public:
 	SelectCardAction(ApplicationManager* pApp);
 	virtual void ReadActionParameters() ; // Reads parameters required for action to execute 

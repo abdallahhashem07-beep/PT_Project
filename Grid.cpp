@@ -104,6 +104,11 @@ Card * Grid::GetClipboard() const // to be used in paste
 	return clipboard;
 }
 
+void Grid::SetSelectedCard(Card* card)
+{
+
+}
+
 void Grid::SetEndGame(bool endGame)
 {
 	this->endGame = endGame;
@@ -220,6 +225,14 @@ void Grid::PrintErrorMessage(string msg)
 	pOutput->ClearStatusBar();
 }
 
+
+Card* Grid::GetCardAtCell(const CellPosition& pos) const
+{
+	if (!pos.IsValidCell())
+		return NULL;
+
+	return cellList[pos.VCell()][pos.HCell()]->GetCard();
+}
 
 Grid::~Grid()
 {

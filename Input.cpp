@@ -176,4 +176,16 @@ CellPosition Input::GetCellClicked() const
 	return cellPos;
 }
 
+bool Input::IsQPressed()
+{
+	char key;
+	pWind->WaitKeyPress(key);
+	if (key == 'q')
+		return 1;
+	else
+		return 0;
+		
+
+}
+
 ////////////////////////////////////////////////////////////////////////////////////////// 

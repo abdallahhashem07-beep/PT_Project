@@ -41,6 +41,12 @@ Card * Cell::GetCard() const
 	return pCard;
 }
 
+void Cell::SetHighlighted(bool highlighted)
+{
+	this->highlighted = highlighted;
+
+}
+
 
 // ======= Drawing Functions ======= 
 
