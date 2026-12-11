@@ -166,6 +166,10 @@ Player * Grid::GetCurrentPlayer() const
 	return playerList[currPlayerNumber];
 }
 
+int Grid::GetCurrPlayerNumber() {
+	return currPlayerNumber;
+}
+
 // ========= User Interface Functions =========
 
 

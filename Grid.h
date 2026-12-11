@@ -65,7 +65,8 @@ public:
 	void CheckPlayerCollision(Player* pMovingPlayer);
 	// ========= Other Getters =========
 	
-	Player * GetCurrentPlayer() const;	// Gets a Pointer to the Current Player	                                    
+	Player * GetCurrentPlayer() const;	// Gets a Pointer to the Current Player	      
+	int GetCurrPlayerNumber();
 
 	// ========= User Interface Functions =========
 

@@ -39,7 +39,7 @@ void InputDiceValueAction::Execute()
 	}
 
 	Output* pOut = pGrid->GetOutput();
-	pOut->PrintMessage("You Entered: " + to_string(diceNumber));
+	pOut->PrintMessage("Player " + to_string(pGrid->GetCurrPlayerNumber()) + " Entered: " + to_string(diceNumber));
 
 	// 3- Get current player
 	Player* pPlayer = pGrid->GetCurrentPlayer();

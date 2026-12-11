@@ -27,7 +27,7 @@ void RollDiceAction::Execute()
 
 	// 1- Check if the Game is ended (Use the GetEndGame() function of pGrid), if yes, make the appropriate action
 	if (pGrid->GetEndGame()) {
-		pGrid->PrintErrorMessage("The game has already ended! Click to continue...");
+		pGrid->PrintErrorMessage("The game ended. Click to continue.");
 		return;
 	}
 	// -- If not ended, do the following --:
@@ -36,7 +36,7 @@ void RollDiceAction::Execute()
 	srand((int)time(NULL)); // time is for different seed each run
 	int diceNumber = 1 + rand() % 6; // from 1 to 6 --> should change seed
 	Output* pOut = pGrid->GetOutput();
-	pOut->PrintMessage("You rolled: " + to_string(diceNumber));
+	pOut->PrintMessage("Player " + to_string(pGrid->GetCurrPlayerNumber()) + " rolled: " + to_string(diceNumber));
 
 	// 3- Get the "current" player from pGrid
 	Player* pPlayer = pGrid->GetCurrentPlayer();
