@@ -1,8 +1,13 @@
 #pragma once
 #include "Action.h"
 class SelectCardAction :
+
     public Action
 {
+protected:
+	CellPosition CardPostion;
+public:
+	SelectCardAction(ApplicationManager* pApp);
 	virtual void ReadActionParameters() ; // Reads parameters required for action to execute 
 	// (code depends on action type so virtual)
 
