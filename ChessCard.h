@@ -1,0 +1,23 @@
+#pragma once
+#include "Card.h"
+
+class ChessCard : public Card
+{
+
+public:
+
+	ChessCard(const CellPosition & pos);
+
+
+
+	// ============ Virtual Functions ============
+
+	virtual	color GetCellColor(); // Returns the cell background color of the card type
+
+	///TODO: decide the parent virtual functions to override here (if any)
+
+	///TODO: Add the NEW VIRTUAL FUNCTIONS needed for Chess Cards 
+
+	virtual ~ChessCard();
+};
+

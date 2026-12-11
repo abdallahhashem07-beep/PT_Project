@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Action" Collapsed="true">
+    <Position X="7.5" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAAAAACQAAEAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Action.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="pManager" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="AddCardAction" Collapsed="true">
+    <Position X="8.75" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAASAAEAAAAQAAQAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>AddCardAction.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="RollDiceAction" Collapsed="true">
+    <Position X="6.5" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAQAAAAAAAQAAAAAAAAAQACAAAAAAAA=</HashCode>
+      <FileName>RollDiceAction.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ApplicationManager" Collapsed="true">
+    <Position X="7.25" Y="5.75" Width="1.75" />
+    <AssociationLine Name="pOutput" Type="Output" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="9" Y="6.062" />
+        <Point X="9.938" Y="6.062" />
+        <Point X="9.938" Y="5.562" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAIAAIQAQAAAAAAAAAAAAAgAAAAEAACAABQAAAA=</HashCode>
+      <FileName>ApplicationManager.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="pGrid" />
+      <Field Name="pOutput" />
+      <Field Name="pInput" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Card" Collapsed="true">
+    <Position X="3.5" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAgADAAAgAAAAAAIABAAQAAAQAAAIAAAAAAAAA=</HashCode>
+      <FileName>Card.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="position" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Card_LDR" Collapsed="true">
+    <Position X="2.25" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAADAAAAAAAABAAAAgAAAAAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Card_LDR.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ChessCard" Collapsed="true">
+    <Position X="4.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAAAAAAAAAAAAAhAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ChessCard.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NormalCard" Collapsed="true">
+    <Position X="2.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAACAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NormalCard.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Cell" Collapsed="true">
+    <Position X="4.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAgAAAIBAIAAEQAAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>Cell.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="pCard" />
+      <Field Name="position" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Grid" Collapsed="true">
+    <Position X="7.25" Y="3.75" Width="1.5" />
+    <AssociationLine Name="pInput" Type="Input" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="8.75" Y="3.938" />
+        <Point X="8.823" Y="3.937" Type="JumpStart" />
+        <Point X="8.99" Y="3.938" Type="JumpEnd" />
+        <Point X="9.938" Y="3.938" />
+        <Point X="9.938" Y="3.062" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="pOutput" Type="Output" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="8.75" Y="4.125" />
+        <Point X="8.823" Y="4.125" Type="JumpStart" />
+        <Point X="8.99" Y="4.125" Type="JumpEnd" />
+        <Point X="9.938" Y="4.125" />
+        <Point X="9.938" Y="5" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AwAAIhAAEwACQAAIAAAAAAAhAAAQAAeAABCAAAQAAQA=</HashCode>
+      <FileName>Grid.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="pInput" />
+      <Field Name="pOutput" />
+    </ShowAsAssociation>
+    <ShowAsCollectionAssociation>
+      <Field Name="cellList" />
+      <Field Name="playerList" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="CellPosition" Collapsed="true">
+    <Position X="2" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAABgCAQIAAAACAAQAAAAAAAAAAAAAAEABCAgAA=</HashCode>
+      <FileName>CellPosition.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Input" Collapsed="true">
+    <Position X="9.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAQAAIAAAEAABAAAEAAAAAAAAAAAAAAAgAQ=</HashCode>
+      <FileName>Input.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="pWind" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Output" Collapsed="true">
+    <Position X="9.5" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAiAAQBAAA0AIAAAAABIAAEAAgAAQAAAABAEIAAAgAA=</HashCode>
+      <FileName>Output.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="pWind" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="Player" Collapsed="true">
+    <Position X="4.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAGAAAAIIAAAgAAAAAAgAAAAAIAIAAAAgAABQEAAAg=</HashCode>
+      <FileName>Player.h</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="pCell" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="window" Collapsed="true">
+    <Position X="10.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>lJITjJAVABAAoEAUADQAkCDGASAH6FKIAEtkaGIGQME=</HashCode>
+      <FileName>CMUgraphicsLib\CMUgraphics.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
