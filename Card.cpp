@@ -4,6 +4,7 @@
 Card::Card(const CellPosition & pos) // sets the cell position of the Card
 {
 	position = pos; // Sets Position
+	uniqueID[pos.GetCellNum()] = pos.GetCellNum();
 }
 
 CellPosition Card::GetPosition() const
@@ -36,6 +37,16 @@ void Card::ReadCardInputs(Grid * pGrid)
 	// and if we make it pure virtual, that will make those Cards abstract classes
 }
 
+
+void Card::Save(ofstream& OutFile)
+{
+
+}
+
+void Card::load(ifstream& Infile)
+{
+
+}
 
 Card::~Card()
 {
