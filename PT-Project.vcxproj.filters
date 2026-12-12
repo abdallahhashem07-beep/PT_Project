@@ -193,12 +193,10 @@
     <ClCompile Include="SwitchToDesignModeAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="ExitAction.cpp">
-      <Filter>Actions</Filter>
-    </ClCompile>
     <ClCompile Include="SelectCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
+    <ClCompile Include="Card_SNK.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -319,12 +317,10 @@
     <ClInclude Include="SwitchToDesignModeAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="ExitAction.h">
-      <Filter>Actions</Filter>
-    </ClInclude>
     <ClInclude Include="SelectCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
+    <ClInclude Include="Card_SNK.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="ClassDiagram.cd" />

@@ -10,15 +10,16 @@ using namespace std;
 // it may have additional data members, in addition, functions like: Apply(), ...etc. have different implementation depending on card type
 class Card
 {
-	static int uniqueID[99];
+	static	int uniqueID;
+	
 protected:
 	CellPosition position; // The current cell position of the card
-
+	int id;
 	string cardCode; // A string representing the card code
 	 
 public:
 	Card(const CellPosition & pos);   // A Constructor for card that takes the cell position of it
-
+	void setid(int loadid);
 	
 	CellPosition GetPosition() const; // The getter of position
 

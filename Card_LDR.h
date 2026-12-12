@@ -20,7 +20,8 @@ public:
 
 	virtual void Apply(Grid* pGrid, Player* pPlayer); // Applies the effect of Card_LDR on the passed Player in "play-mode"
 	                                                  // by moving him up the number of "rows"
-	
+	virtual void Save(ofstream& OutFile);
+	virtual void load(ifstream& Infile);
 	virtual ~Card_LDR(); // A Virtual Destructor
 };
 

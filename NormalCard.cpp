@@ -6,6 +6,7 @@ NormalCard::NormalCard(const CellPosition & pos) : Card(pos)
 }
 
 
+
 NormalCard::~NormalCard()
 {
 }

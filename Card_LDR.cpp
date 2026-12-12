@@ -12,8 +12,15 @@ Card_LDR::~Card_LDR(void)
 void Card_LDR::SetRows(int rows)
 {
 	///TOODO: Make any needed validations (if any)
-
+	if (rows <= 0 )
+	{
+		this->rows = 0;
+		return;
+	}
+	if (position.IsValidCell() && rows > position.VCell())
+		rows = position.VCell();
 	this->rows = rows;
+	
 }
 
 void Card_LDR::ReadCardInputs(Grid * pGrid)
@@ -38,6 +45,14 @@ void Card_LDR::ReadCardInputs(Grid * pGrid)
 	// to be able to perform its Apply() action later
 
 	// 3- Clear the status bar
+	while (rows <= 0)
+	{
+		pOutput->PrintMessage("number of rows must be greater than 0 ");
+		int r = pInput->GetInteger(pOutput);
+		SetRows(r);
+	}
+
+
 
 	pOutput->ClearStatusBar();
 
@@ -52,7 +67,16 @@ void Card_LDR::Apply(Grid* pGrid, Player* pPlayer)
 	//    If he reaches a card, show “You have reached a card: <card type, card inputs>. Click to continue.”, wait for a click, then apply the card action.
 	
 	pGrid->PrintErrorMessage("You have reached a card: <" + cardCode + ", Rows=" + to_string(rows) + ">" + ". Click to continue ...");
+	 
+	int targetv = position.VCell() - rows;
 
+	if (targetv < 0)
+	{
+		targetv = 0;
+	}
+	CellPosition cPos = position;
+	cPos.SetVCell(targetv);
+	pGrid->UpdatePlayerCell(pPlayer, cPos);
 
 	// 2- Move the player up the number of "rows"
 	
@@ -61,4 +85,18 @@ void Card_LDR::Apply(Grid* pGrid, Player* pPlayer)
 
 
 
+}
+
+void Card_LDR::Save(ofstream& OutFile)
+{
+	NormalCard::Save(OutFile);
+	OutFile << " " << rows << endl;
+}
+
+void Card_LDR::load(ifstream& Infile)
+{
+	NormalCard::load(Infile); 
+	int r;
+	Infile >> r;              
+	SetRows(r);
 }
