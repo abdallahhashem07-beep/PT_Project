@@ -193,10 +193,10 @@
     <ClCompile Include="SwitchToDesignModeAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="ExitAction.cpp">
+    <ClCompile Include="SelectCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="SelectCardAction.cpp">
+    <ClCompile Include="CopyCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
   </ItemGroup>
@@ -319,10 +319,10 @@
     <ClInclude Include="SwitchToDesignModeAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="ExitAction.h">
+    <ClInclude Include="SelectCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="SelectCardAction.h">
+    <ClInclude Include="CopyCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
   </ItemGroup>
