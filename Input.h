@@ -38,6 +38,7 @@ public:
 										 // If the click is NOT on a cellposition, (-1,-1) is returned
 										 // This function is like GetPointClicked but returns Cell Position NOT Real Coordinates
 	bool IsQPressed();
+	bool IsCellClicked(CellPosition& cellPos) const;
 };
 
 #endif

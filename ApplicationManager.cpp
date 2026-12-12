@@ -7,7 +7,7 @@
 #include "SwitchToDesignModeAction.h"
 #include "SwitchToPlayModeAction.h"
 #include "NewGameAction.h"
-
+#include"SelectCardAction.h"
 ///TODO: Add #include for all action types
 
 ApplicationManager::ApplicationManager()
@@ -88,7 +88,10 @@ void ApplicationManager::ExecuteAction(ActionType ActType)
 	case NEW_GAME:
 		pAct = new NewGameAction(this);
 		break;
-	
+	case SELECT_CARD:
+		pAct = new SelectCardAction(this);
+		break;
+
 		
 
 		///TODO: Add a case for EACH Action type in the Design mode or Play mode

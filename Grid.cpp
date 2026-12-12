@@ -30,6 +30,7 @@ Grid::Grid(Input * pInput, Output * pOutput) : pInput(pInput), pOutput(pOutput) 
 
 	// Initialize endGame with false
 	endGame = false;
+	selectedCard = NULL;//we set it to null if it does not point to a card cell
 }
 
 
@@ -104,9 +105,25 @@ Card * Grid::GetClipboard() const // to be used in paste
 	return clipboard;
 }
 
-void Grid::SetSelectedCard(Card* card)
+void Grid::SetSelectedCard(Card* pCard)
 {
+	// Un-highlight the cell of the old selected card (if any)
+	if (selectedCard != NULL)
+	{
+		CellPosition oldPos = selectedCard->GetPosition();
+		if (oldPos.IsValidCell())
+			cellList[oldPos.VCell()][oldPos.HCell()]->SetHighlighted(false);
+	}
 
+	selectedCard = pCard;
+
+	// Highlight the cell of the new selected card (if any)
+	if (selectedCard != NULL)
+	{
+		CellPosition newPos = selectedCard->GetPosition();
+		if (newPos.IsValidCell())
+			cellList[newPos.VCell()][newPos.HCell()]->SetHighlighted(true);
+	}
 }
 
 void Grid::SetEndGame(bool endGame)

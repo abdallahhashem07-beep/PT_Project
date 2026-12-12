@@ -178,14 +178,25 @@ CellPosition Input::GetCellClicked() const
 
 bool Input::IsQPressed()
 {
-	char key;
-	pWind->WaitKeyPress(key);
-	if (key == 'q')
-		return 1;
-	else
-		return 0;
-		
-
+	char key='a';
+	pWind->GetKeyPress(key);
+	return (key == 'q' || key == 'Q');	
 }
+
+bool Input::IsCellClicked(CellPosition& cellPos) const
+{
+	int x, y;
+	if (pWind->GetMouseClick(x, y) == NO_CLICK)   // no click yet, return immediately
+		return false;
+
+	cellPos = CellPosition();                     // (-1,-1) unless the click is on the grid
+	if (y >= UI.ToolBarHeight && y <= (UI.height - UI.StatusBarHeight))
+	{
+		cellPos.SetHCell(x / UI.CellWidth);
+		cellPos.SetVCell((y - UI.ToolBarHeight) / UI.CellHeight);
+	}
+	return true;                                  // a click happened (maybe outside the grid)
+}
+
 
 ////////////////////////////////////////////////////////////////////////////////////////// 
