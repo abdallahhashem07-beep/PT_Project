@@ -205,6 +205,7 @@
     <ClCompile Include="MoveCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
+    <ClCompile Include="ShuffleCardAction.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -337,6 +338,7 @@
     <ClInclude Include="MoveCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
+    <ClInclude Include="ShuffleCardAction.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="ClassDiagram.cd" />
