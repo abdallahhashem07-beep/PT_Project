@@ -37,6 +37,11 @@ void Card::ReadCardInputs(Grid * pGrid)
 }
 
 
+void Card::SetPosition(const CellPosition& pos)
+{
+	position = pos;
+}
+
 Card::~Card()
 {
 }

@@ -1,5 +1,6 @@
 #include "PasteCardAction.h"
 #include"Grid.h"
+#include"Card.h"
 
 PasteCardAction::PasteCardAction(ApplicationManager* pApp):Action(pApp)
 {
@@ -33,6 +34,22 @@ void PasteCardAction::ReadActionParameters()
 
 void PasteCardAction::Execute()
 {
+	ReadActionParameters();
+	if (!destination.IsValidCell())
+		return;
+	Grid* pGrid = pManager->GetGrid();
+	Card* pNewCard = pGrid->GetClipboard()->Clone();
+	pNewCard->SetPosition(destination);
+	bool added = pGrid->AddCardToCell(pNewCard);
+	//If the Card cannot be added in the Cell, print the error message and deallocate the new card
+		if (!added)
+		{
+			pGrid->PrintErrorMessage("Error: The card cannot be pasted in this cell! Click to continue ...");
+			delete pNewCard;
+			return;
+		}
+
+	pGrid->GetOutput()->PrintMessage("Card is pasted in cell " + to_string(destination.GetCellNum()));
 }
 
 PasteCardAction::~PasteCardAction()

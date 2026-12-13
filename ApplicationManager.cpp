@@ -9,6 +9,7 @@
 #include "NewGameAction.h"
 #include"SelectCardAction.h"
 #include"CopyCardAction.h"
+#include"PasteCardAction.h"
 ///TODO: Add #include for all action types
 
 ApplicationManager::ApplicationManager()
@@ -89,15 +90,18 @@ void ApplicationManager::ExecuteAction(ActionType ActType)
 	case NEW_GAME:
 		pAct = new NewGameAction(this);
 		break;
+	
+
+		///TODO: Add a case for EACH Action type in the Design mode or Play mode
 	case SELECT_CARD:
 		pAct = new SelectCardAction(this);
 		break;
 	case COPY_CARD:
 		pAct = new CopyCardAction(this);
 		break;
-
-		///TODO: Add a case for EACH Action type in the Design mode or Play mode
-
+	case PASTE_CARD:
+		pAct = new PasteCardAction(this);
+		break;
 
 
 	case STATUS:	// a click on the status bar ==> no action

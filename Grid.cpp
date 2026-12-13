@@ -44,6 +44,9 @@ bool Grid::AddCardToCell(Card * pNewCard)  ///TODO: think if any validation is n
 
 	if (pos.IsValidCell()) // Check if valid position
 	{
+		int cellNum = pos.GetCellNum();
+		if (cellNum == 1 || cellNum == 99)
+			return false;
 		// Get the previous Card of the Cell
 		Card * pPrevCard = cellList[pos.VCell()][pos.HCell()]->GetCard();
 		if( pPrevCard)  // the cell already contains a card (if not null)
