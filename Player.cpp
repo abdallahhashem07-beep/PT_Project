@@ -12,6 +12,11 @@ Player::Player(Cell * pCell, int playerNum) : lives(3), health(100), playerNum(p
 
 // ====== Setters and Getters ======
 
+int Player::GetjustRolledDiceNum()
+{
+	return justRolledDiceNum;
+}
+
 void Player::SetCell(Cell * cell)
 {
 	pCell = cell;

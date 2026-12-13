@@ -133,7 +133,9 @@
     <ClCompile Include="AddCardAction.cpp" />
     <ClCompile Include="ApplicationManager.cpp" />
     <ClCompile Include="Card.cpp" />
+    <ClCompile Include="Card_CEL.cpp" />
     <ClCompile Include="Card_LDR.cpp" />
+    <ClCompile Include="Card_MOV.cpp" />
     <ClCompile Include="Card_SNK.cpp" />
     <ClCompile Include="Cell.cpp" />
     <ClCompile Include="CellPosition.cpp" />
@@ -192,7 +194,9 @@
     <ClInclude Include="AddCardAction.h" />
     <ClInclude Include="ApplicationManager.h" />
     <ClInclude Include="Card.h" />
+    <ClInclude Include="Card_CEL.h" />
     <ClInclude Include="Card_LDR.h" />
+    <ClInclude Include="Card_MOV.h" />
     <ClInclude Include="Card_SNK.h" />
     <ClInclude Include="Cell.h" />
     <ClInclude Include="CellPosition.h" />

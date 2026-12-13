@@ -37,6 +37,12 @@ void Card_LDR::ReadCardInputs(Grid * pGrid)
 	
 	pOutput->PrintMessage("New Card_LDR: Enter its number of rows ...");
 	int r = pInput->GetInteger(pOutput);
+	while (rows <= 0)
+	{
+		pOutput->PrintMessage("number of rows must be greater than 0 ");
+		r = pInput->GetInteger(pOutput);
+
+	}
 	SetRows(r); // Use the setter to perform the validations
 
 	// [ Note ]:
@@ -45,15 +51,7 @@ void Card_LDR::ReadCardInputs(Grid * pGrid)
 	// to be able to perform its Apply() action later
 
 	// 3- Clear the status bar
-	while (rows <= 0)
-	{
-		pOutput->PrintMessage("number of rows must be greater than 0 ");
-		int r = pInput->GetInteger(pOutput);
-		SetRows(r);
-	}
-
-
-
+	
 	pOutput->ClearStatusBar();
 
 }

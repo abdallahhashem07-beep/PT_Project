@@ -197,6 +197,8 @@
       <Filter>Actions</Filter>
     </ClCompile>
     <ClCompile Include="Card_SNK.cpp" />
+    <ClCompile Include="Card_CEL.cpp" />
+    <ClCompile Include="Card_MOV.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -321,6 +323,8 @@
       <Filter>Actions</Filter>
     </ClInclude>
     <ClInclude Include="Card_SNK.h" />
+    <ClInclude Include="Card_CEL.h" />
+    <ClInclude Include="Card_MOV.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="ClassDiagram.cd" />
