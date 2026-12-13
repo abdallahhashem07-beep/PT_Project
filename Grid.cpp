@@ -126,6 +126,13 @@ void Grid::SetSelectedCard(Card* pCard)
 	}
 }
 
+Card* Grid::GetSelectedCard()
+{
+	return selectedCard;
+}
+
+
+
 void Grid::SetEndGame(bool endGame)
 {
 	this->endGame = endGame;

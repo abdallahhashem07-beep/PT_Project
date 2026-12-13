@@ -46,7 +46,7 @@ public:
 	
 	//virtual void Save(ofstream &OutFile) = 0;	// Saves the GameObject parameters to the file
 	//virtual void Load(ifstream &Infile) = 0;	// Loads and Reads the GameObject parameters from the file
-
+	virtual Card* Clone() const = 0; // will be used in design mode by copy and paste
 	virtual	color GetCellColor() = 0; // Returns the cell background color of the card type
 
 	virtual ~Card(); // A Virtual Destructor

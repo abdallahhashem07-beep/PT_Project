@@ -53,7 +53,8 @@ public:
 
 	void SetClipboard(Card * card);  // A setter to be used in copy/cut (in order NOT to break class responsibilities)
 	Card * GetClipboard() const;	 // A getter to be used in paste (in order NOT to break class responsibilities)
-	void SetSelectedCard(Card* pCard);
+	void SetSelectedCard(Card* pCard);// A setter to be used in desgin mode
+	Card* GetSelectedCard();// A getter to be be used in design mode
 	void SetEndGame(bool endGame);	 // A setter for endGame data member
 	bool GetEndGame() const;		 // A getter for endGame data member
 

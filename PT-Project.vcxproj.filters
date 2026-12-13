@@ -199,6 +199,9 @@
     <ClCompile Include="CopyCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
+    <ClCompile Include="PasteCardAction.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -323,6 +326,9 @@
       <Filter>Actions</Filter>
     </ClInclude>
     <ClInclude Include="CopyCardAction.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
+    <ClInclude Include="PasteCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
   </ItemGroup>

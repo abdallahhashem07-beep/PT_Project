@@ -20,7 +20,7 @@ public:
 
 	virtual void Apply(Grid* pGrid, Player* pPlayer); // Applies the effect of Card_LDR on the passed Player in "play-mode"
 	                                                  // by moving him up the number of "rows"
-	
+	virtual Card* Clone() const;
 	virtual ~Card_LDR(); // A Virtual Destructor
 };
 
