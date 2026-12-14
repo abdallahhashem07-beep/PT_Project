@@ -27,10 +27,8 @@ void CopyCardAction::Execute()
 	}
 	Card* pCopy = pSelected->Clone();
 
-	//  Set the clipboard of the Grid with the copy
-	
+	//Set the clipboard of the Grid with the copy
 	pGrid->SetClipboard(pCopy);
-
 	//  Print a message to the user on the statusbar
 	pGrid->GetOutput()->PrintMessage("Card " + pSelected->GetCardCode() + " is copied to the clipboard");
 

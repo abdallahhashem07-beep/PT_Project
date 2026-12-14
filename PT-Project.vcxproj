@@ -185,6 +185,7 @@
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="Main.cpp" />
     <ClCompile Include="RollDiceAction.cpp" />
+    <ClCompile Include="SaveGridAction.cpp" />
     <ClCompile Include="SelectCardAction.cpp" />
     <ClCompile Include="ShuffleCardAction.cpp" />
     <ClCompile Include="SwitchToDesignModeAction.cpp" />
@@ -231,6 +232,7 @@
     <ClInclude Include="PasteCardAction.h" />
     <ClInclude Include="Player.h" />
     <ClInclude Include="RollDiceAction.h" />
+    <ClInclude Include="SaveGridAction.h" />
     <ClInclude Include="SelectCardAction.h" />
     <ClInclude Include="ShuffleCardAction.h" />
     <ClInclude Include="SwitchToDesignModeAction.h" />

@@ -18,7 +18,7 @@ void AddCardAction::ReadActionParameters()
 
 
 	///TODO: Make the needed validations on the read inputs below
-
+	Grid* pGrid = pManager->GetGrid();// this was added to print error message if the card position was invalid cell
 
 	// 1- Get a Pointer to the Input / Output Interfaces
 	Input * pInput = pManager->GetGrid()->GetInput();
@@ -34,7 +34,25 @@ void AddCardAction::ReadActionParameters()
 
 	// Note: Reading the [ card inputs ] of this card type
 	//       will be done in Execute() after dynamically allocating the card-type object
-
+	if (!cardPosition.IsValidCell())
+	{
+		pGrid->PrintErrorMessage("Error: Invalid cell! Click to continue ...");
+		return;
+	}
+	// Validation: we can't add cards in cell 1 or cell 99
+	if (cardPosition.GetCellNum() == 1 || cardPosition.GetCellNum() == 99)
+	{
+		pGrid->PrintErrorMessage("Error: Cards cannot be placed in cell 1 or cell 99! Click to continue ...");
+		cardPosition = CellPosition(); // an invalid position, so Execute() will stop
+		return;
+	}
+	// Validation: as each cell holds at most one card we make sure that no card is placed in it before adding the card
+	if (pGrid->GetCardAtCell(cardPosition) != NULL)
+	{
+		pGrid->PrintErrorMessage("Error: This cell already has a card! Click to continue ...");
+		cardPosition = CellPosition(); // an invalid position, so Execute() will stop
+		return;
+	}
 }
 
 void AddCardAction::Execute() 
@@ -46,6 +64,9 @@ void AddCardAction::Execute()
 
 	// 1- The first line of any Action Execution is to read its parameter first to set data members
 	ReadActionParameters(); 
+	// If the cell was not valid, stop the action
+	if (!cardPosition.IsValidCell())
+		return;
 	
 	// 2- If condition on the "cardCode" and create the appropriate card object type
 

@@ -12,6 +12,7 @@
 #include"PasteCardAction.h"
 #include"MoveCardAction.h"
 #include"ShuffleCardAction.h"
+#include "SaveGridAction.h"
 ///TODO: Add #include for all action types
 
 ApplicationManager::ApplicationManager()
@@ -109,6 +110,9 @@ void ApplicationManager::ExecuteAction(ActionType ActType)
 		break;
 	case SHUFFLE_CARD:
 		pAct = new ShuffleCardAction(this);
+		break;
+	case SAVE_GRID:
+		pAct = new SaveGridAction(this);
 		break;
 
 	case STATUS:	// a click on the status bar ==> no action

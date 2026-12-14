@@ -3,6 +3,7 @@
 #include "Player.h"
 #include "CellPosition.h"
 #include <string>
+#include<fstream>
 using namespace std;
 
 // Base Class of All Types of Cards
@@ -14,7 +15,9 @@ protected:
 	CellPosition position; // The current cell position of the card
 
 	string cardCode; // A string representing the card code
-
+	int cardID;
+	static int nextCardID;
+	
 public:
 	Card(const CellPosition & pos);   // A Constructor for card that takes the cell position of it
 
@@ -37,7 +40,7 @@ public:
 
 	virtual void Apply(Grid* pGrid, Player* pPlayer) = 0;  // Applys the effect/action of the card on the passed Player in "play-mode"
 	                                                       // For example, applying a ladder card is by moving player up, and so on
-														   // It is a virtual function (implementation depends on Card Type)
+	virtual void Save(ofstream& OutFile) const;													   // It is a virtual function (implementation depends on Card Type)
 
 	// The following functions are examples of what should be supported by the Card class
 	// They should be overridden appropriately by each inherited class

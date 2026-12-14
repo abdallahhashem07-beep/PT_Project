@@ -10,7 +10,7 @@ class Card_LDR : public NormalCard
 {
 	// Card_LDR Inputs:
 	int rows; // the number of rows to move up
-
+	
 public:
 	Card_LDR(const CellPosition & pos); // A Constructor takes card position
 
@@ -21,6 +21,7 @@ public:
 	virtual void Apply(Grid* pGrid, Player* pPlayer); // Applies the effect of Card_LDR on the passed Player in "play-mode"
 	                                                  // by moving him up the number of "rows"
 	virtual Card* Clone() const;
+	virtual void Save(ofstream& OutFile) const;
 	virtual ~Card_LDR(); // A Virtual Destructor
 };
 

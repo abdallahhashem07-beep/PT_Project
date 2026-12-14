@@ -12,11 +12,12 @@ void PasteCardAction::ReadActionParameters()
 	Grid* pGrid = pManager->GetGrid();
 	Input* pInput = pGrid->GetInput();
 	Output* pOutput = pGrid->GetOutput();
-	destination = CellPosition();//it is initially set to (-1,-1) by the default constructor
+	destination = CellPosition();//it is initially set to (-1,-1) by the default constructor of class cellposition
 	
 	if (pGrid->GetClipboard() == NULL)// checking if there is a copied card or no
 	{
 		pGrid->PrintErrorMessage("Error: The clipboard is empty, copy a card first! Click to continue ...");
+		// this is what appears if someone tries to paste when there is nothig already copied
 		return;
 	}
 	pOutput->PrintMessage("Click on the destination cell: ");
@@ -27,9 +28,6 @@ void PasteCardAction::ReadActionParameters()
 		destination = CellPosition();
 		return;
 	}
-
-
-
 }
 
 void PasteCardAction::Execute()

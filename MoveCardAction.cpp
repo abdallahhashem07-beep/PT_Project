@@ -33,23 +33,24 @@ void MoveCardAction::ReadActionParameters()
 void MoveCardAction::Execute()
 {
 	ReadActionParameters();
-	// If the operation was cancelled, nothing to do
+	
 	if (!destination.IsValidCell())
 		return;
 
 	Grid* pGrid = pManager->GetGrid();
 	Card* pCard = pGrid->GetSelectedCard();
 	CellPosition oldPosition = pCard->GetPosition();
-	// Un-select the card first (the Grid un-highlights its old cell)
+	// Un-select the card first
 	pGrid->SetSelectedCard(NULL);
-	// Remove the card from its old cell without deallocating it because we are moving it to another place not deleting it
+	// Remove the card from its old cell without deallocating it 
+	// because we are moving it to another place not deleting it
 	pGrid->RemoveCardFromCell(oldPosition);
 	//Set the new position of the card and add it to its new cell
 	pCard->SetPosition(destination);
 	bool added = pGrid->AddCardToCell(pCard);
 	//Set the new position of the card and add it to its new cell
 	pCard->SetPosition(destination);
-	//If the card was not not added to the new cell we keep it at its original cell
+	//If the card was not not added to the new cell we keep it at it is in the original cell
 	if (!added)
 	{
 		pCard->SetPosition(oldPosition);

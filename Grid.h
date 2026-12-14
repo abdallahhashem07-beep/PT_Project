@@ -57,9 +57,9 @@ public:
 	Card* GetSelectedCard();// A getter to be be used in design mode
 	void SetEndGame(bool endGame);	 // A setter for endGame data member
 	bool GetEndGame() const;		 // A getter for endGame data member
-
+	int GetCardsCount() const;          // Counts the cards of the grid (used in saving the grid)
 	void AdvanceCurrentPlayer();     // Increments the currPlayerNum and if reaches MaxPlayerCount reset to 0 (using %)
-
+	void SaveAll(ofstream& OutFile) const; // Loops on the cells and calls the virtual Card::Save() of each card 
 	///TODO: add any needed setter/getter "EXCEPT" ANY setters or getters of "cellList" or "playerList" (Forbidden for class Responsibilities)
 
 	void ResetPlayers();			//resets all data member do defualt (-abdallah-)

@@ -12,6 +12,12 @@ Card* Card_LDR::Clone() const
 	return new Card_LDR(*this);
 }
 
+void Card_LDR::Save(ofstream& OutFile) const
+{
+	Card::Save(OutFile); 
+	OutFile << "\t" << rows << endl;
+}
+
 Card_LDR::~Card_LDR(void)
 {
 }

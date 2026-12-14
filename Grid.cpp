@@ -110,7 +110,7 @@ Card * Grid::GetClipboard() const // to be used in paste
 
 void Grid::SetSelectedCard(Card* pCard)
 {
-	// Un-highlight the cell of the old selected card (if any)
+	// remove the highlight of the old selected card 
 	if (selectedCard != NULL)
 	{
 		CellPosition oldPos = selectedCard->GetPosition();
@@ -120,7 +120,7 @@ void Grid::SetSelectedCard(Card* pCard)
 
 	selectedCard = pCard;
 
-	// Highlight the cell of the new selected card (if any)
+	// Highlight the cell of the new selected card 
 	if (selectedCard != NULL)
 	{
 		CellPosition newPos = selectedCard->GetPosition();
@@ -146,6 +146,21 @@ bool Grid::GetEndGame() const
 	return endGame;
 }
 
+int Grid::GetCardsCount() const
+{
+	int count = 0;
+	for (int i = NumVerticalCells - 1; i >= 0; i--) // bottom up
+	{
+		for (int j = 0; j < NumHorizontalCells; j++) // left to right
+		{
+			if (cellList[i][j]->GetCard() != NULL)
+				count++;
+		}
+	}
+	return count;
+
+}
+
 void Grid::AdvanceCurrentPlayer()
 {
 	for (int i = 0; i < MaxPlayerCount; i++)
@@ -156,6 +171,20 @@ void Grid::AdvanceCurrentPlayer()
 			return;
 		}
 	}
+}
+
+void Grid::SaveAll(ofstream& OutFile) const
+{
+	for (int i = NumVerticalCells - 1; i >= 0; i--) // bottom up (so the cards are saved in increasing cell number)
+	{
+		for (int j = 0; j < NumHorizontalCells; j++) // left to right
+		{
+			Card* pCard = cellList[i][j]->GetCard();
+			if (pCard != NULL)
+				pCard->Save(OutFile); // virtual: each card type saves itself
+		}
+	}
+
 }
 
 // ========= Other Getters =========
