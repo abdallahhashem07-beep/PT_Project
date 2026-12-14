@@ -18,6 +18,13 @@ void Card_LDR::Save(ofstream& OutFile) const
 	OutFile << "\t" << rows << endl;
 }
 
+void Card_LDR::Load(ifstream& InFile)
+{
+	int r;
+	InFile >> r;
+	SetRows(r);
+}
+
 Card_LDR::~Card_LDR(void)
 {
 }

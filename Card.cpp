@@ -43,6 +43,11 @@ void Card::Save(ofstream& OutFile) const
 
 }
 
+void Card::Load(ifstream& InFile)
+{
+
+}
+
 
 void Card::SetPosition(const CellPosition& pos)
 {

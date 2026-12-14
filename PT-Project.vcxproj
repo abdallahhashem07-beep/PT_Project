@@ -180,6 +180,7 @@
     <ClCompile Include="MoveCardAction.cpp" />
     <ClCompile Include="NewGameAction.cpp" />
     <ClCompile Include="NormalCard.cpp" />
+    <ClCompile Include="OpenGridAction.cpp" />
     <ClCompile Include="Output.cpp" />
     <ClCompile Include="PasteCardAction.cpp" />
     <ClCompile Include="Player.cpp" />
@@ -228,6 +229,7 @@
     <ClInclude Include="MoveCardAction.h" />
     <ClInclude Include="NewGameAction.h" />
     <ClInclude Include="NormalCard.h" />
+    <ClInclude Include="OpenGridAction.h" />
     <ClInclude Include="Output.h" />
     <ClInclude Include="PasteCardAction.h" />
     <ClInclude Include="Player.h" />

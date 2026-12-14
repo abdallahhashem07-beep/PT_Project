@@ -22,6 +22,7 @@ public:
 	                                                  // by moving him up the number of "rows"
 	virtual Card* Clone() const;
 	virtual void Save(ofstream& OutFile) const;
+	virtual void Load(ifstream& InFile);
 	virtual ~Card_LDR(); // A Virtual Destructor
 };
 

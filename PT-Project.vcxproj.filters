@@ -205,8 +205,13 @@
     <ClCompile Include="MoveCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="ShuffleCardAction.cpp" />
     <ClCompile Include="SaveGridAction.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
+    <ClCompile Include="OpenGridAction.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
+    <ClCompile Include="ShuffleCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
   </ItemGroup>
@@ -341,8 +346,13 @@
     <ClInclude Include="MoveCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="ShuffleCardAction.h" />
     <ClInclude Include="SaveGridAction.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
+    <ClInclude Include="OpenGridAction.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
+    <ClInclude Include="ShuffleCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
   </ItemGroup>

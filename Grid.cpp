@@ -290,6 +290,26 @@ Card* Grid::GetCardAtCell(const CellPosition& pos) const
 	return cellList[pos.VCell()][pos.HCell()]->GetCard();
 }
 
+void Grid::DeleteAllCards()
+{
+	
+		SetSelectedCard(NULL); // first, because it needs the selected card to be still alive
+
+		for (int i = NumVerticalCells - 1; i >= 0; i--)
+		{
+			for (int j = 0; j < NumHorizontalCells; j++)
+			{
+				Card* pCard = cellList[i][j]->GetCard();
+				if (pCard != NULL)
+				{
+					cellList[i][j]->SetCard(NULL);
+					delete pCard;
+				}
+			}
+		}
+	
+}
+
 Grid::~Grid()
 {
 	delete pInput;

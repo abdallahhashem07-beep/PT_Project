@@ -41,7 +41,7 @@ public:
 	virtual void Apply(Grid* pGrid, Player* pPlayer) = 0;  // Applys the effect/action of the card on the passed Player in "play-mode"
 	                                                       // For example, applying a ladder card is by moving player up, and so on
 	virtual void Save(ofstream& OutFile) const;													   // It is a virtual function (implementation depends on Card Type)
-
+	virtual void Load(ifstream& InFile);
 	// The following functions are examples of what should be supported by the Card class
 	// They should be overridden appropriately by each inherited class
 

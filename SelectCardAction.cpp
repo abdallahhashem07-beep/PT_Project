@@ -47,7 +47,7 @@ void SelectCardAction::Execute()
 	Card* pCard = pGrid->GetCardAtCell(CardPosition);
 	pGrid->SetSelectedCard(pCard);
 
-	// 4- Print a message to the user on the statusbar
+	// Print a message to the user on the statusbar
 	pGrid->GetOutput()->PrintMessage("Card " + pCard->GetCardCode() + " in cell " + to_string(CardPosition.GetCellNum()) + " is selected");
 
 
