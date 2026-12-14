@@ -199,6 +199,7 @@
     <ClCompile Include="Card_SNK.cpp" />
     <ClCompile Include="Card_CEL.cpp" />
     <ClCompile Include="Card_MOV.cpp" />
+    <ClCompile Include="Card_CRD.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -325,6 +326,7 @@
     <ClInclude Include="Card_SNK.h" />
     <ClInclude Include="Card_CEL.h" />
     <ClInclude Include="Card_MOV.h" />
+    <ClInclude Include="Card_CRD.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="ClassDiagram.cd" />
