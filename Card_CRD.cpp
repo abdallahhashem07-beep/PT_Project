@@ -40,6 +40,14 @@ void Card_CRD::Apply(Grid* pGrid, Player* pPlayer)
 {
 	string direcionText = Direction ? "Next Card" : "Previous Card";
 	pGrid->PrintErrorMessage("You have reached a card: <" + cardCode + ", Direction=" + direcionText + ">" + ". Click to continue ...");
+	
+	Card* pTarget = Direction ? pGrid->GetNextCard(position) : pGrid->GetPreviousCard(position); // created these two funcions in grid class
+	if (pTarget == NULL)
+		return;
+	pGrid->UpdatePlayerCell(pPlayer, pTarget->GetPosition());
+	pGrid->CheckPlayerCollision(pPlayer);
+	if (Direction)
+		pTarget->Apply(pGrid, pPlayer);
 
 
 
