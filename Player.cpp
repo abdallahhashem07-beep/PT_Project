@@ -7,10 +7,39 @@ Player::Player(Cell * pCell, int playerNum) : lives(3), health(100), playerNum(p
 {
 	this->pCell = pCell;
 	
+	skipNextRoll = false;
 	// Make all the needed initialization or validations
 }
 
 // ====== Setters and Getters ======
+
+void Player::SetHealth(int h)
+{
+	if (h < 0)
+	{
+		h = 0;
+	}
+	if (h > 100)
+	{
+		h = 100;
+	}
+
+	health = h;
+}
+int Player::GetjustRolledDiceNum()
+{
+	return justRolledDiceNum;
+}
+
+void Player::SetSkipNextRoll(bool skip)
+{
+	skipNextRoll = skip;
+}
+
+bool Player::GetSkipNextRoll() const
+{
+	return skipNextRoll;
+}
 
 void Player::SetCell(Cell * cell)
 {
@@ -20,6 +49,11 @@ void Player::SetCell(Cell * cell)
 Cell* Player::GetCell() const
 {
 	return pCell;
+}
+
+int Player::GetHealth()
+{
+	return health;
 }
 
 void Player::SetLives(int lives)

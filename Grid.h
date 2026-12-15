@@ -79,6 +79,12 @@ public:
 
 	void PrintErrorMessage(string msg); // Prints an error message on statusbar, Waits for mouse click then clears statusbar
 									    // We added this function once here because it is used many times by other classes
+
+	Card* GetNextCard(const CellPosition& pos);    //added func to get next card for Card_CRD to work
+	Card* GetPreviousCard(const CellPosition& pos);   //added func to get previous card for Card_CRD to work
+
+
+
 	Card* GetCardAtCell(const CellPosition& pos) const;
 	void Grid::DeleteAllCards();
 	

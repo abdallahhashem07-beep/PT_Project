@@ -194,6 +194,7 @@
       <Filter>Actions</Filter>
     </ClCompile>
     <ClCompile Include="SelectCardAction.cpp">
+    <ClCompile Include="SelectCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
     <ClCompile Include="CopyCardAction.cpp">
@@ -214,6 +215,12 @@
     <ClCompile Include="ShuffleCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
+    <ClCompile Include="Card_SNK.cpp" />
+    <ClCompile Include="Card_CEL.cpp" />
+    <ClCompile Include="Card_MOV.cpp" />
+    <ClCompile Include="Card_CRD.cpp" />
+    <ClCompile Include="Card_DIC.cpp" />
+    <ClCompile Include="Card_BNS.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="CMUgraphicsLib\auxil.h">
@@ -335,6 +342,7 @@
       <Filter>Actions</Filter>
     </ClInclude>
     <ClInclude Include="SelectCardAction.h">
+    <ClInclude Include="SelectCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
     <ClInclude Include="CopyCardAction.h">
@@ -355,6 +363,12 @@
     <ClInclude Include="ShuffleCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
+    <ClInclude Include="Card_SNK.h" />
+    <ClInclude Include="Card_CEL.h" />
+    <ClInclude Include="Card_MOV.h" />
+    <ClInclude Include="Card_CRD.h" />
+    <ClInclude Include="Card_DIC.h" />
+    <ClInclude Include="Card_BNS.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="ClassDiagram.cd" />
