@@ -107,8 +107,8 @@ void Card_LDR::Apply(Grid* pGrid, Player* pPlayer)
 
 void Card_LDR::Save(ofstream& OutFile) const
 {
-	NormalCard::Save(OutFile);
-	OutFile << " " << rows << endl;
+	Card::Save(OutFile);
+	OutFile << "\t" << rows << endl;
 }
 
 void Card_LDR::Load(ifstream& Infile)

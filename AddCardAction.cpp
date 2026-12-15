@@ -3,6 +3,13 @@
 #include "Input.h"
 #include "Output.h"
 #include "Card_LDR.h"
+#include"Card_BNS.h"
+#include"Card_CEL.h"
+#include"Card_CRD.h"
+#include"Card_DIC.h"
+#include"Card_MOV.h"
+#include"Card_SNK.h"
+
 
 AddCardAction::AddCardAction(ApplicationManager *pApp) : Action(pApp)
 {
@@ -75,9 +82,18 @@ void AddCardAction::Execute()
 		pCard = new Card_LDR(cardPosition);
 
 	///TODO: Add the remaining else-if-condition cases of other card types
-
-
-
+	if (cardCode == "DIC")
+		pCard = new Card_DIC(cardPosition);
+	if (cardCode == "BNS")
+		pCard = new Card_BNS(cardPosition);
+	if (cardCode == "CEL")
+		pCard = new Card_CEL(cardPosition);
+	if (cardCode == "CRD")
+		pCard = new Card_CRD(cardPosition);
+	if (cardCode == "SNK")
+		pCard = new Card_SNK(cardPosition);
+	if (cardCode == "MOV")
+		pCard = new Card_MOV(cardPosition);
 	// 3- If pCard is correctly set in the if-condition case (i.e. if pCard is pointing to an object -- NOT NULL)
 	if (pCard)
 	{

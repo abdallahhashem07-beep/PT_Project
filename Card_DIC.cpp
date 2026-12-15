@@ -66,6 +66,11 @@ void Card_DIC::Load(ifstream& Infile)
 	setAction(Act);
 }
 
+Card* Card_DIC::Clone() const
+{
+	return new Card_DIC(*this);
+}
+
 Card_DIC::~Card_DIC()
 {
 }

@@ -82,6 +82,11 @@ void Card_BNS::Load(ifstream& Infile)
 	SetAmount(amount);
 }
 
+Card* Card_BNS::Clone() const
+{
+	return new Card_BNS(*this);
+}
+
 Card_BNS::~Card_BNS()
 {
 }

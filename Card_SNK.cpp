@@ -65,6 +65,11 @@ void Card_SNK::Load(ifstream& Infile)
 	SetRows(r);
 }
 
+Card* Card_SNK::Clone() const
+{
+	return new Card_SNK(*this);
+}
+
 Card_SNK::~Card_SNK()
 {
 }

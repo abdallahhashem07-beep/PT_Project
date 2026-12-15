@@ -1,5 +1,6 @@
 #include "Card_CEL.h"
-
+#include "Card.h"
+#include"NormalCard.h"
 Card_CEL::Card_CEL(const CellPosition& pos):NormalCard(pos)
 {
 	cardCode = "CEL";
@@ -48,6 +49,13 @@ void Card_CEL::Load(ifstream& Infile)
 	Infile >> cellNum;
 	setdestination(CellPosition(cellNum));
 }
+
+Card* Card_CEL::Clone() const
+{
+	return new Card_CEL(*this);
+}
+
+
 
 Card_CEL::~Card_CEL()
 {

@@ -67,6 +67,11 @@ void Card_CRD::Load(ifstream& Infile)
 	setDirection(direc);
 }
 
+Card* Card_CRD::Clone() const
+{
+	return new Card_CRD(*this);
+}
+
 Card_CRD::~Card_CRD()
 {
 }
