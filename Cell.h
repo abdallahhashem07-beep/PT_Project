@@ -36,5 +36,8 @@ public:
 
 	void Draw(Output* pOutput) const;	// Draws the Cell either has Card or No Card 
 
+	void SetHighlighted(bool h);
+	bool IsHighlighted() const;
+
 };
 

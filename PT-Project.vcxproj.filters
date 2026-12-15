@@ -193,10 +193,22 @@
     <ClCompile Include="SwitchToDesignModeAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="ExitAction.cpp">
+    <ClCompile Include="SelectCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
-    <ClCompile Include="SelectCardAction.cpp">
+    <ClCompile Include="Card_KNG.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
+    <ClCompile Include="Card_NYT.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
+    <ClCompile Include="Card_QUN.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
+    <ClCompile Include="Card_ROK.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
+    <ClCompile Include="DeleteCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
   </ItemGroup>
@@ -319,10 +331,20 @@
     <ClInclude Include="SwitchToDesignModeAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="ExitAction.h">
+    <ClInclude Include="SelectCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
-    <ClInclude Include="SelectCardAction.h">
+    <ClInclude Include="Card_ROK.h" />
+    <ClInclude Include="Card_KNG.h">
+      <Filter>GameObjects\Cards</Filter>
+    </ClInclude>
+    <ClInclude Include="Card_NYT.h">
+      <Filter>GameObjects\Cards</Filter>
+    </ClInclude>
+    <ClInclude Include="Card_QUN.h">
+      <Filter>GameObjects\Cards</Filter>
+    </ClInclude>
+    <ClInclude Include="DeleteCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
   </ItemGroup>

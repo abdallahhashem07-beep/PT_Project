@@ -54,3 +54,12 @@ void Cell::Draw(Output* pOutput) const
 		pOutput->DrawCell(position, "", highlighted); // draw empty cell (no card -1)
 }
 
+void Cell::SetHighlighted(bool h)
+{
+	highlighted = h;
+}
+
+bool Cell::IsHighlighted() const
+{
+	return highlighted;
+}

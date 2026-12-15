@@ -63,6 +63,11 @@ public:
 
 	void ResetPlayers();			//resets all data member do defualt (-abdallah-)
 	void CheckPlayerCollision(Player* pMovingPlayer);
+
+	void HighlightCell(const CellPosition& pos, bool h);
+	int GetPlayersInCell(const CellPosition& pos, Player* players[]) const;
+	int GetCardCount(const string& code) const;
+
 	// ========= Other Getters =========
 	
 	Player * GetCurrentPlayer() const;	// Gets a Pointer to the Current Player	      

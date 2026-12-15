@@ -126,6 +126,54 @@ void Grid::AdvanceCurrentPlayer()
 	}
 }
 
+
+void Grid::HighlightCell(const CellPosition& pos, bool h)
+{
+	if (!pos.IsValidCell())
+		return;
+
+	Cell* pCell = cellList[pos.VCell()][pos.HCell()];
+	pCell->SetHighlighted(h);
+	pCell->Draw(pOutput);
+	pOutput->PrintMessage("Grid: Cell " + to_string(pos.GetCellNum()) + (h ? " highlighted." : " unhighlighted."));
+}
+
+int Grid::GetPlayersInCell(const CellPosition& pos, Player* players[]) const
+{
+	if (!pos.IsValidCell())
+		return 0;
+
+	int count = 0;
+	for (int i = 0; i < MaxPlayerCount; i++)
+	{
+		if (playerList[i] != NULL && playerList[i]->GetLives() > 0 && playerList[i]->GetCell() != NULL)
+		{
+			if (playerList[i]->GetCell()->GetCellPosition().GetCellNum() == pos.GetCellNum())
+			{
+				players[count] = playerList[i];
+				count++;
+			}
+		}
+	}
+	return count;
+}
+
+int Grid::GetCardCount(const string& code) const
+{
+	int count = 0;
+	for (int i = 0; i < NumVerticalCells; i++)
+	{
+		for (int j = 0; j < NumHorizontalCells; j++)
+		{
+			Card* pCard = cellList[i][j]->GetCard();
+			if (pCard != NULL && pCard->GetCardCode() == code)
+			{
+				count++;
+			}
+		}
+	}
+	return count;
+}
 // ========= Other Getters =========
 
 void Grid::ResetPlayers()
