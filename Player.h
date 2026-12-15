@@ -13,16 +13,21 @@ class Player
 	int lives;	     	   // current number of player lives
 	int health;		       // current value of player's health
 	int justRolledDiceNum; // the current dice number which is just rolled by the player
-	
+	bool skipNextRoll;     // added it bec it is needed for class Card_DIC
 public:
 
 	Player(Cell * pCell, int playerNum); // Constructor making any needed initializations
 
 	// ====== Setters and Getters ======
 	int GetjustRolledDiceNum();   //added getter for justRolledDiceNum
+
+	void SetSkipNextRoll(bool skip);
+	bool GetSkipNextRoll() const;
+
 	void SetCell(Cell * cell);		// A setter for the pCell
 	Cell* GetCell() const;			// A getter for the pCell
-
+	int GetHealth();            //added gat health to be used in Card_BNS
+	void SetHealth(int h);      // added set health to be used in Card_BNS
 	void SetLives(int lives);		// A setter for the lives
 	int GetLives() const;			// a getter for the lives
 
