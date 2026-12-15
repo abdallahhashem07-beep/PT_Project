@@ -14,6 +14,7 @@
 #include"ShuffleCardAction.h"
 #include "SaveGridAction.h"
 #include"OpenGridAction.h"
+
 ///TODO: Add #include for all action types
 
 ApplicationManager::ApplicationManager()

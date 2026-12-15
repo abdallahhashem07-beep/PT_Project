@@ -96,6 +96,21 @@ void Card_QUN::Apply(Grid* pGrid, Player* pPlayer)
 	pGrid->UpdateInterface();
 }
 
+void Card_QUN::Save(ofstream& OutFile) const
+{
+	Card::Save(OutFile);
+	OutFile << endl;
+}
+
+void Card_QUN::Load(ifstream& Infile)
+{
+}
+
+Card* Card_QUN::Clone() const
+{
+	return new Card_QUN(*this);
+}
+
 Card_QUN::~Card_QUN()
 {
 }

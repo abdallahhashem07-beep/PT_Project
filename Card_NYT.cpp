@@ -106,6 +106,22 @@ void Card_NYT::Apply(Grid* pGrid, Player* pPlayer)
 	pGrid->UpdateInterface();
 }
 
+void Card_NYT::Save(ofstream& OutFile) const
+{
+	Card::Save(OutFile);
+	OutFile << endl;
+}
+
+void Card_NYT::Load(ifstream& Infile)
+{
+
+}
+
+Card* Card_NYT::Clone() const
+{
+	return new Card_NYT(*this);
+}
+
 Card_NYT::~Card_NYT()
 {
 }

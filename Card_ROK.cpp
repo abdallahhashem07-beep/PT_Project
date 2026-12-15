@@ -86,6 +86,21 @@ void Card_ROK::Apply(Grid* pGrid, Player* pPlayer)
 	pGrid->UpdateInterface();
 }
 
+void Card_ROK::Save(ofstream& OutFile) const
+{
+	Card::Save(OutFile);
+	OutFile << endl;
+}
+
+void Card_ROK::Load(ifstream& Infile)
+{
+}
+
+Card* Card_ROK::Clone() const
+{
+	return new Card_ROK(*this);
+}
+
 Card_ROK::~Card_ROK()
 {
 }

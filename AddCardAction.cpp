@@ -9,6 +9,10 @@
 #include"Card_DIC.h"
 #include"Card_MOV.h"
 #include"Card_SNK.h"
+#include"Card_KNG.h"
+#include"Card_NYT.h"
+#include"Card_QUN.h"
+#include"Card_ROK.h"
 
 
 AddCardAction::AddCardAction(ApplicationManager *pApp) : Action(pApp)
@@ -94,6 +98,14 @@ void AddCardAction::Execute()
 		pCard = new Card_SNK(cardPosition);
 	else if (cardCode == "MOV")
 		pCard = new Card_MOV(cardPosition);
+	else if (cardCode == "KNG")
+		pCard = new Card_KNG(cardPosition);
+	else if (cardCode == "NYT")
+		pCard = new Card_NYT(cardPosition);
+	else if (cardCode == "QUN")
+		pCard = new Card_QUN(cardPosition);
+	else if (cardCode == "ROK")
+		pCard = new Card_ROK(cardPosition);
 	// 3- If pCard is correctly set in the if-condition case (i.e. if pCard is pointing to an object -- NOT NULL)
 	if (pCard)
 	{

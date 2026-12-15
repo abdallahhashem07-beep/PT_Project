@@ -1,5 +1,6 @@
 #include "Card_KNG.h"
-
+#include"Card.h"
+#include"ChessCard.h"
 Card_KNG::Card_KNG(const CellPosition& pos) : ChessCard(pos)
 {
 	cardCode = "KNG";
@@ -67,6 +68,24 @@ void Card_KNG::Apply(Grid* pGrid, Player* pPlayer)
 	HighlightRange(pGrid, range, count, false);
 	pGrid->UpdateInterface();
 }
+
+Card* Card_KNG::Clone() const
+{
+	return new Card_KNG(*this);
+}
+
+void Card_KNG::Save(ofstream& OutFile) const
+{
+	Card::Save(OutFile);
+	OutFile << endl;
+}
+
+void Card_KNG::Load(ifstream& InFile)
+{
+
+}
+
+
 
 Card_KNG::~Card_KNG()
 {

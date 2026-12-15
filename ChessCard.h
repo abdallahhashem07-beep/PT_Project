@@ -1,5 +1,6 @@
 #pragma once
 #include "Card.h"
+#include <fstream>
 
 class ChessCard : public Card
 {
@@ -13,6 +14,8 @@ public:
 
 	virtual color GetCellColor(); // chess card cell color
 	virtual void GetRange(CellPosition range[], int& count) = 0; // range of each piece
-
+	virtual Card* Clone() const;
+	virtual void Save(ofstream& OutFile) const;													   // It is a virtual function (implementation depends on Card Type)
+	virtual void Load(ifstream& InFile);
 	virtual ~ChessCard(); // destructor
 };

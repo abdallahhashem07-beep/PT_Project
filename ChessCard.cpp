@@ -57,6 +57,19 @@ int ChessCard::GetPlayersInRange(Grid* pGrid, CellPosition range[], int count, P
 	return total;
 }
 
+Card* ChessCard::Clone() const
+{
+	return nullptr;
+}
+
+void ChessCard::Save(ofstream& OutFile) const
+{
+}
+
+void ChessCard::Load(ifstream& InFile)
+{
+}
+
 ChessCard::~ChessCard()
 {
 }
