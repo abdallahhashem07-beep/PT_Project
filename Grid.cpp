@@ -220,6 +220,33 @@ void Grid::PrintErrorMessage(string msg)
 	pOutput->ClearStatusBar();
 }
 
+Card* Grid::GetNextCard(const CellPosition& pos)
+{
+
+	for (int i = pos.GetCellNum() + 1; i <= 99; i++)
+	{
+		CellPosition p(i);
+		Card* pCard = cellList[p.VCell()][p.HCell()]->GetCard();
+		if (pCard != nullptr)
+			return pCard;
+	}
+	
+	return nullptr;
+}
+
+Card* Grid::GetPreviousCard(const CellPosition& pos)
+{
+	for (int i = pos.GetCellNum() - 1; i >= 1; i--)
+	{
+		CellPosition p(i);
+		Card* pCard = cellList[p.VCell()][p.HCell()]->GetCard();
+		if (pCard != nullptr)
+			return pCard;
+	}
+
+	return nullptr;
+}
+
 
 Grid::~Grid()
 {

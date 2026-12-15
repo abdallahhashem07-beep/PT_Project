@@ -30,6 +30,16 @@ void RollDiceAction::Execute()
 		pGrid->PrintErrorMessage("The game ended. Click to continue.");
 		return;
 	}
+	Player* pPlayer = pGrid->GetCurrentPlayer();
+
+	if (pPlayer->GetSkipNextRoll())
+	{
+		pPlayer->SetSkipNextRoll(false);
+		pGrid->PrintErrorMessage("Player " + to_string(pGrid->GetCurrPlayerNumber()) +" turn is skipped. Click to continue ...");
+		pGrid->AdvanceCurrentPlayer();
+		return;
+
+	}
 	// -- If not ended, do the following --:
 
 	// 2- Generate a random number from 1 to 6 --> This step is done for you
@@ -38,8 +48,8 @@ void RollDiceAction::Execute()
 	Output* pOut = pGrid->GetOutput();
 	pOut->PrintMessage("Player " + to_string(pGrid->GetCurrPlayerNumber()) + " rolled: " + to_string(diceNumber));
 
-	// 3- Get the "current" player from pGrid
-	Player* pPlayer = pGrid->GetCurrentPlayer();
+	// 3- Get the "current" player from pGrid  // i Ahmed moved this line above bec of Card_DIC
+	  
 	// 4- Move the currentPlayer using function Move of class player
 	pPlayer->Move(pGrid, diceNumber);
 	// 5- Advance the current player number of pGrid

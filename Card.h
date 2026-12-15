@@ -1,5 +1,5 @@
 #pragma once
-
+#include<fstream>
 #include "Player.h"
 #include "CellPosition.h"
 #include <string>
@@ -10,14 +10,17 @@ using namespace std;
 // it may have additional data members, in addition, functions like: Apply(), ...etc. have different implementation depending on card type
 class Card
 {
+	static	int uniqueID;
+	
 protected:
 	CellPosition position; // The current cell position of the card
-
+	int id;
 	string cardCode; // A string representing the card code
-
+	 
 public:
 	Card(const CellPosition & pos);   // A Constructor for card that takes the cell position of it
-
+	void setid(int loadid);
+	
 	CellPosition GetPosition() const; // The getter of position
 
 	void SetCardCode(string ccode);   // The setter of card number
@@ -43,7 +46,8 @@ public:
 	// They should be overridden appropriately by each inherited class
 
 	///TODO: Decide the parameters that you should pass to each function ====	
-	
+	virtual void Save(ofstream& OutFile);
+	virtual void load(ifstream& Infile);
 	//virtual void Save(ofstream &OutFile) = 0;	// Saves the GameObject parameters to the file
 	//virtual void Load(ifstream &Infile) = 0;	// Loads and Reads the GameObject parameters from the file
 
