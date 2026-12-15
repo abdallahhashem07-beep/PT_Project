@@ -82,17 +82,17 @@ void AddCardAction::Execute()
 		pCard = new Card_LDR(cardPosition);
 
 	///TODO: Add the remaining else-if-condition cases of other card types
-	if (cardCode == "DIC")
+	else if (cardCode == "DIC")
 		pCard = new Card_DIC(cardPosition);
-	if (cardCode == "BNS")
+	else if (cardCode == "BNS")
 		pCard = new Card_BNS(cardPosition);
-	if (cardCode == "CEL")
+	else if (cardCode == "CEL")
 		pCard = new Card_CEL(cardPosition);
-	if (cardCode == "CRD")
+	else if (cardCode == "CRD")
 		pCard = new Card_CRD(cardPosition);
-	if (cardCode == "SNK")
+	else if (cardCode == "SNK")
 		pCard = new Card_SNK(cardPosition);
-	if (cardCode == "MOV")
+	else if (cardCode == "MOV")
 		pCard = new Card_MOV(cardPosition);
 	// 3- If pCard is correctly set in the if-condition case (i.e. if pCard is pointing to an object -- NOT NULL)
 	if (pCard)
