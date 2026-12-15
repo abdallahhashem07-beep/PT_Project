@@ -61,4 +61,13 @@ void Cell::Draw(Output* pOutput) const
 	else // If Card pointer is NULL (no card)
 		pOutput->DrawCell(position, "", highlighted); // draw empty cell (no card -1)
 }
+//
+//void Cell::SetHighlighted(bool h)
+//{
+//	highlighted = h;
+//}
 
+bool Cell::IsHighlighted() const
+{
+	return highlighted;
+}

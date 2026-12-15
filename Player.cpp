@@ -110,6 +110,19 @@ void Player::ClearDrawing(Output* pOutput) const
 	///TODO: use the appropriate output function to draw the player with "cellColor" (to clear it)
 
 }
+//
+//void Player::SetHealth(int h)
+//{
+//	if (h < 0)
+//		health = 0;
+//	else
+//		health = h;
+//}
+
+int Player::GetHealth() const
+{
+	return health;
+}
 
 // ====== Game Functions ======
 
@@ -137,11 +150,11 @@ void Player::Move(Grid * pGrid, int diceNumber)
 	// 2- Get the player current cell position, say "position", and add to it the diceNumber to update it with the new position
 	//    Using the appropriate function of CellPosition class
 	int playerNextPosition = diceNumber + GetCell()->GetCellPosition().GetCellNum();
-	if (playerNextPosition > 99) {
-		pGrid->PrintErrorMessage("Player exceeded 99.");
+	if (playerNextPosition > 100) {
+		pGrid->PrintErrorMessage("Player exceeded 100.");
 		return;
 	}
-	else if (playerNextPosition == 99) {
+	else if (playerNextPosition == 100) {
 		pGrid->UpdatePlayerCell(this, CellPosition(99));
 		pGrid->SetEndGame(true);
 		pGrid->GetOutput()->PrintMessage("Game Over.");

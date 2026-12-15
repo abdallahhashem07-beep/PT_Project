@@ -210,9 +210,23 @@
       <Filter>Actions</Filter>
     </ClCompile>
     <ClCompile Include="OpenGridAction.cpp">
+    <ClCompile Include="SelectCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
     <ClCompile Include="ShuffleCardAction.cpp">
+    <ClCompile Include="Card_KNG.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
+    <ClCompile Include="Card_NYT.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
+    <ClCompile Include="Card_QUN.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
+    <ClCompile Include="Card_ROK.cpp">
+      <Filter>GameObjects\Cards</Filter>
+    </ClCompile>
+    <ClCompile Include="DeleteCardAction.cpp">
       <Filter>Actions</Filter>
     </ClCompile>
     <ClCompile Include="Card_SNK.cpp" />
@@ -358,9 +372,21 @@
       <Filter>Actions</Filter>
     </ClInclude>
     <ClInclude Include="OpenGridAction.h">
+    <ClInclude Include="SelectCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
     <ClInclude Include="ShuffleCardAction.h">
+    <ClInclude Include="Card_ROK.h" />
+    <ClInclude Include="Card_KNG.h">
+      <Filter>GameObjects\Cards</Filter>
+    </ClInclude>
+    <ClInclude Include="Card_NYT.h">
+      <Filter>GameObjects\Cards</Filter>
+    </ClInclude>
+    <ClInclude Include="Card_QUN.h">
+      <Filter>GameObjects\Cards</Filter>
+    </ClInclude>
+    <ClInclude Include="DeleteCardAction.h">
       <Filter>Actions</Filter>
     </ClInclude>
     <ClInclude Include="Card_SNK.h" />

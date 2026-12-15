@@ -3,21 +3,16 @@
 
 class ChessCard : public Card
 {
+protected:
+	void HighlightRange(Grid* pGrid, CellPosition range[], int count, bool highlight); // highlight range cells
+	bool IsInRange(CellPosition pos, CellPosition range[], int count); // check if cell in range
+	int GetPlayersInRange(Grid* pGrid, CellPosition range[], int count, Player* players[]); // get players in range
 
 public:
+	ChessCard(const CellPosition& pos); // constructor
 
-	ChessCard(const CellPosition & pos);
+	virtual color GetCellColor(); // chess card cell color
+	virtual void GetRange(CellPosition range[], int& count) = 0; // range of each piece
 
-
-
-	// ============ Virtual Functions ============
-
-	virtual	color GetCellColor(); // Returns the cell background color of the card type
-
-	///TODO: decide the parent virtual functions to override here (if any)
-
-	///TODO: Add the NEW VIRTUAL FUNCTIONS needed for Chess Cards 
-
-	virtual ~ChessCard();
+	virtual ~ChessCard(); // destructor
 };
-

@@ -137,9 +137,13 @@
     <ClCompile Include="Card_CEL.cpp" />
     <ClCompile Include="Card_CRD.cpp" />
     <ClCompile Include="Card_DIC.cpp" />
+    <ClCompile Include="Card_KNG.cpp" />
     <ClCompile Include="Card_LDR.cpp" />
     <ClCompile Include="Card_MOV.cpp" />
     <ClCompile Include="Card_SNK.cpp" />
+    <ClCompile Include="Card_NYT.cpp" />
+    <ClCompile Include="Card_QUN.cpp" />
+    <ClCompile Include="Card_ROK.cpp" />
     <ClCompile Include="Cell.cpp" />
     <ClCompile Include="CellPosition.cpp" />
     <ClCompile Include="ChessCard.cpp" />
@@ -180,6 +184,7 @@
     <ClCompile Include="CMUgraphicsLib\jpeg\jquant2.c" />
     <ClCompile Include="CMUgraphicsLib\jpeg\jutils.c" />
     <ClCompile Include="CopyCardAction.cpp" />
+    <ClCompile Include="DeleteCardAction.cpp" />
     <ClCompile Include="Grid.cpp" />
     <ClCompile Include="Input.cpp" />
     <ClCompile Include="InputDiceValueAction.cpp" />
@@ -207,9 +212,13 @@
     <ClInclude Include="Card_CEL.h" />
     <ClInclude Include="Card_CRD.h" />
     <ClInclude Include="Card_DIC.h" />
+    <ClInclude Include="Card_KNG.h" />
     <ClInclude Include="Card_LDR.h" />
     <ClInclude Include="Card_MOV.h" />
     <ClInclude Include="Card_SNK.h" />
+    <ClInclude Include="Card_NYT.h" />
+    <ClInclude Include="Card_QUN.h" />
+    <ClInclude Include="Card_ROK.h" />
     <ClInclude Include="Cell.h" />
     <ClInclude Include="CellPosition.h" />
     <ClInclude Include="ChessCard.h" />
@@ -235,6 +244,7 @@
     <ClInclude Include="CMUgraphicsLib\jpeg\jversion.h" />
     <ClInclude Include="CopyCardAction.h" />
     <ClInclude Include="DEFS.h" />
+    <ClInclude Include="DeleteCardAction.h" />
     <ClInclude Include="Grid.h" />
     <ClInclude Include="Input.h" />
     <ClInclude Include="InputDiceValueAction.h" />
